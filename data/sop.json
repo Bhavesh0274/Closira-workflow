@@ -1,0 +1,73 @@
+{
+  "business": {
+    "name": "Bloom Aesthetics Clinic",
+    "type": "Aesthetics / cosmetic clinic",
+    "hours": "Monday to Saturday, 9:00 am to 7:00 pm",
+    "closed": "Sundays",
+    "currency": "GBP",
+    "currency_symbol": "\u00a3"
+  },
+  "services": [
+    {
+      "name": "Botox",
+      "price_from": 200,
+      "price_display": "from \u00a3200",
+      "notes": "Anti-wrinkle injection treatment. Final price depends on the number of areas treated; confirmed at consultation."
+    },
+    {
+      "name": "Fillers",
+      "price_from": 250,
+      "price_display": "from \u00a3250",
+      "notes": "Dermal filler treatment. Final price depends on product and volume used; confirmed at consultation."
+    },
+    {
+      "name": "Consultation",
+      "price_from": 0,
+      "price_display": "free",
+      "notes": "Initial consultation to discuss suitability and treatment options. No charge."
+    }
+  ],
+  "booking": {
+    "channels": ["WhatsApp", "Website"],
+    "policy": "Bookings can be made via WhatsApp or the website.",
+    "cancellation_policy": "24 hours notice required to cancel or reschedule an appointment."
+  },
+  "escalation_rules": {
+    "description": "Hand off the conversation to a human team member if ANY of the following are true.",
+    "triggers": [
+      {
+        "id": "complaint",
+        "description": "The customer raises a complaint or is dissatisfied with a service, staff member, or outcome."
+      },
+      {
+        "id": "medical_question",
+        "description": "The customer asks a medical or clinical question (e.g. side effects, drug interactions, suitability with a condition, aftercare beyond general info, anything requiring clinical judgement)."
+      },
+      {
+        "id": "pricing_negotiation",
+        "description": "The customer attempts to negotiate, asks for a discount, or pushes for a custom price."
+      },
+      {
+        "id": "unanswered_questions",
+        "description": "More than 2 customer questions cannot be answered from the SOP within the session."
+      }
+    ]
+  },
+  "lead_qualification": {
+    "description": "Questions used to qualify an inbound enquiry into a potential booking.",
+    "questions": [
+      {
+        "id": "service_interest",
+        "question": "Which treatment are you most interested in \u2014 Botox, fillers, or a free consultation?"
+      },
+      {
+        "id": "timing",
+        "question": "Roughly when were you hoping to come in (this week, this month, or just exploring for now)?"
+      },
+      {
+        "id": "first_time",
+        "question": "Have you had this treatment before, or would this be your first time with us?"
+      }
+    ]
+  }
+}
